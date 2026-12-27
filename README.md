@@ -1,51 +1,52 @@
-## Netochukwu Udechukwu
+# Netochukwu Udechukwu
 
-**BBA, Management Information Systems | University of Houston-Downtown**
+**Management Information Systems Graduate | IT Support | Cybersecurity & Data Analytics**
 
-Greater Houston, Texas
+Bachelor of Business Administration in Management Information Systems · University of Houston–Downtown · December 2026
 
-I’m an MIS student with experience supporting users as an ITS Help Desk Student Worker and completing academic projects in systems analysis, databases, enterprise systems, and cybersecurity operations. I’m interested in opportunities across information technology, cybersecurity, data analytics, artificial intelligence, enterprise systems, and cloud computing.
+## About Me
 
-## Education
+I’m a Management Information Systems graduate with experience supporting users as an ITS Help Desk Student Worker at Houston Christian University. I also served as Secretary of the National Society of Black Engineers (NSBE), University of Houston–Downtown Chapter.
 
-**University of Houston-Downtown**  
-BBA in Management Information Systems · December 2026  
-GPA: 3.650 / 4.000
-
-## Experience & Leadership
-
-- **ITS Help Desk Student Worker** — Houston Christian University
-- **Secretary** — National Society of Black Engineers (NSBE), UHD Chapter
+My academic work has included systems analysis, relational databases, enterprise systems, and cybersecurity operations. I’m interested in applying technology to practical business and security challenges.
 
 ## Technical Skills
 
-**Programming and databases**  
+**Programming and Databases**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/Java%20fundamentals-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java%20Fundamentals-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
 Relational database design · SQL queries, joins, and data aggregation
 
-**Enterprise and productivity tools**  
-![SAP](https://img.shields.io/badge/SAP%20S%2F4HANA-0FA6D8?style=flat&logo=sap&logoColor=white)
+**Cybersecurity**  
+Information security fundamentals · Risk assessment · Incident reporting
+
+**IT Infrastructure**  
+Technical troubleshooting · Networking fundamentals · Technical documentation
+
+**Enterprise Systems**  
+![SAP S/4HANA](https://img.shields.io/badge/SAP%20S%2F4HANA-0FA6D8?style=flat&logo=sap&logoColor=white)
+
+Procurement · Inventory management · Sales order processing · Financial reconciliation
+
+**Analytical Tools**  
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
-**IT and analysis**  
-Systems analysis and design · Technical troubleshooting · Technical documentation · Networking fundamentals · Information security fundamentals · Risk assessment
+Systems analysis · Requirements analysis · Data aggregation
 
-## Selected Academic Projects
+## Selected Projects
 
-- **AirTech24 HVAC Website** — Systems architecture, requirements analysis, technical feasibility, website development using Wix, and client handoff.
-- **Relational Database Design** — Entity-relationship diagrams, database modeling, SQL queries, joins, and data aggregation.
-- **SAP S/4HANA Exercises** — Procurement, inventory management, sales order processing, and financial reconciliation.
-- **Datacom Cybersecurity Operations** — Forage job simulation involving a simulated data breach investigation, risk assessment, and incident reporting.
+- **AirTech24 HVAC Website** — An academic project covering systems architecture, requirements analysis, technical feasibility, Wix website development, and client handoff.
+- **Relational Database Design** — Designed a relational data model and applied SQL queries, joins, and data aggregation.
+- **SAP S/4HANA Exercises** — Completed exercises in procurement, inventory management, sales order processing, and financial reconciliation.
+- **Datacom Cybersecurity Operations Simulation** — Completed a Forage simulation involving a simulated data breach investigation, risk assessment, and incident reporting.
 
-## Planned Projects
+## Professional Interests
 
-These are planned—not completed—projects:
+Information technology · Cybersecurity · Data analytics · Artificial intelligence · Enterprise systems
 
-- Home Lab and Vulnerability Assessment
-- Network Traffic Anomaly Detection
-- Phishing Detection Classifier
-- End-to-End Data Analytics Project
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/netochukwu-udechukwu)
